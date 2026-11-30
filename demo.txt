@@ -1,3 +1,8 @@
 Git Expriment 3
+<<<<<<< Updated upstream
 Stash test line 
 Experiment 3 stash practice
+=======
+Login branch change
+this is my stadh experimeny.
+>>>>>>> Stashed changes
